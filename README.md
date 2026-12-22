@@ -1,5 +1,7 @@
 # Vedantu Upskilling (vedantuskillacademy.com)
 
+**Deploying or taking over? Start with [HANDOVER.md](HANDOVER.md).**
+
 Umbrella site listing Vedantu Upskilling courses. Next.js 16 (App Router) · TypeScript · Tailwind 4 · Framer Motion.
 Static site: content lives in files, checkout stays on Vedantu's existing pages (this site only links out).
 
